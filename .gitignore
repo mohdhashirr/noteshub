@@ -1,0 +1,15 @@
+# Java / Spring Boot
+backend/target/
+*.class
+*.log
+.idea/
+*.iml
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Secrets (kabhi commit mat karna)
+.env
+.env.local
+application-dev.yml

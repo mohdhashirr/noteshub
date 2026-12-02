@@ -1,15 +1,30 @@
-# Java / Spring Boot
+# ---------- Java / Spring Boot ----------
 backend/target/
 *.class
-*.log
-.idea/
-*.iml
+*.jar
+*.war
+hs_err_pid*
 
-# React / Node
+# ---------- React / Node ----------
 frontend/node_modules/
 frontend/dist/
+npm-debug.log*
 
-# Secrets (kabhi commit mat karna)
+# ---------- IDE / OS ----------
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---------- Secrets (never commit) ----------
 .env
 .env.local
+*.env
+!.env.example
 application-dev.yml
+application-local.yml
+
+# ---------- Logs / uploads ----------
+*.log
+uploads/
